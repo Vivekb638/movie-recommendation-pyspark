@@ -6,6 +6,9 @@ An AI-powered distributed movie recommendation system developed using Apache Spa
 
 The system analyzes user preferences, movie ratings, movie relationships, and user communities to generate personalized movie recommendations.
 
+## Deployed Link
+https://cinematch-movies-recommender.streamlit.app
+
 ## Objectives
 
 - Build a distributed movie data processing pipeline using Apache Spark.
